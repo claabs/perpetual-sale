@@ -14,7 +14,7 @@ import requests
 from bs4 import BeautifulSoup, Tag
 
 TARGET_URL = "https://www.hamrick.com/purchase-vuescan.html"
-FLARESOLVERR_URL = os.getenv("FLARESOLVERR_URL", "http://localhost:8191/v1")
+FLARESOLVERR_URL = os.getenv("FLARESOLVERR_URL", "http://172.17.0.1:8191/v1")
 OUTPUT_DIR = Path(os.getenv("OUTPUT_DIR", "/data"))
 
 PT_TZ = ZoneInfo("America/Los_Angeles")
