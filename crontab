@@ -1,0 +1,5 @@
+# Run every 6 hours
+15 0/6 * * * perpetual-sale
+
+# Debug
+# * * * * * perpetual-sale
